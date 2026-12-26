@@ -44,8 +44,8 @@ Time of the day=Время суток
 Toggle all=Переключить все
 Tools menu=Меню «Инструменты»
 Verification tasks=Задания проверки
-view hash files=Просмотреть файлы хешей
-view log files=Просмотреть файлы журналов
+view hash files=Открыть файлы хешей
+view log files=Открыть журналы
 view saved files=Просмотреть сохранённые файлы
 When parity operation is running=Во время операции с чётностью
 

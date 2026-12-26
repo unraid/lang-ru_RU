@@ -1,9 +1,9 @@
 Display Events=Отображение событий
 File Activity=Активность файлов
 File Activity Monitoring=Мониторинг активности файлов
-Start File Activity=Запустить мониторинг активности файлов
-Stop File Activity Monitoring=Остановить мониторинг активности файлов
-Clear the File Activity log=Очистить журнал активности файлов
+Start File Activity=Начать отслеживание файлов
+Stop File Activity Monitoring=Остановить отслеживание файлов
+Clear the File Activity log=Очистить журнал активности
 Refresh Page=Обновить страницу
 Enable File Activity Monitoring=Включить мониторинг активности файлов
 Enable for Unassigned Devices=Включить для неназначенных устройств

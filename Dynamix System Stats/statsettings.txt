@@ -9,7 +9,7 @@
 Bits per second=Биты в секунду
 Bytes per second=Байт в секунду
 CPU graph scaling=Масштаб графика загрузки ЦП
-Disk Stats=Статистика по дискам
+Disk Stats=Диски
 Ethernet interface=Интерфейс Ethernet
 Four=Четыре
 Header menu=Меню заголовка
@@ -33,7 +33,7 @@ Since start=С момента запуска
 Single=один
 Storage=Хранилище
 System graphs view per row=Количество системных графиков в ряду
-System Stats=Системная статистика
+System Stats=Система
 Three=Три
 Tools menu=Меню «Инструменты»
 Viewable system graphs=Видимые системные графики

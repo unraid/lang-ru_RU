@@ -7,4 +7,4 @@ File system corruption fixed=Повреждение файловой систе�
 Force Log Zeroing=Принудительно обнулить журнал
 No file system corruption detected=Повреждений файловой системы не обнаружено
 Note: While there is some risk, if it is not possible to first mount the filesystem to clear the log, zeroing it is the only option to try and repair the filesystem, and in most cases it results in little or no data loss=Примечание. Если не удаётся смонтировать файловую систему для очистки журнала, единственный способ попытаться восстановить её — обнулить журнал. При этом есть риск потери данных, хотя обычно потери незначительны или отсутствуют.
-Run with Correct flag=Запустить с флагом исправления
+Run with Correct flag=Запустить с исправлением

@@ -1,7 +1,7 @@
 Age Days=Возраст в днях
 Array=Массив
 Array is stopped=Массив **остановлен**
-Browse the Share Recycle Bin=Открыть корзину общего ресурса
+Browse the Share Recycle Bin=Открыть корзину ресурса
 Deleted Files=Удалённые файлы
 Deleted Files Log=Журнал удалённых файлов
 Empty=Очистить
@@ -23,7 +23,7 @@ Recycle Bin Log=Журнал корзины
 Recycle Bin parameters=Настройки корзины
 Recycle Bin permissions=Права доступа к корзине
 Recycle Bin Total Size=Общий размер корзины
-Refresh the Recycle Bin page=Обновить страницу корзины
+Refresh the Recycle Bin page=Обновить корзину
 Remove Aged Files=Удалить старые файлы
 Remove aged files from the Recycle Bin=Удалить старые файлы из корзины
 Remove Aged Files Notification=Уведомление об удалении старых файлов

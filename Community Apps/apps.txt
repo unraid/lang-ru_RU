@@ -121,7 +121,7 @@ Choose A Branch To Install=Выберите ветвь для установки
 ; Multiple application installs
 
 ; no apps selected
-Install Selected Applications=Установить выбранные приложения
+Install Selected Applications=Установить выбранные
 Yes, install it=Да, установить
 
 ; Multi-install popup
@@ -235,7 +235,7 @@ Each month we highlight some of the amazing work from our community=Каждый
 Check out these newly added applications from our awesome community=Посмотрите новые приложения нашего сообщества
 Check out these up and coming apps=Обратите внимание на эти перспективные приложения
 These apps have the highest percentage of new installs=Эти приложения имеют самый высокий процент новых установок.
-An assortment of randomly chosen apps=Ассортимент случайно выбранных приложений
+An assortment of randomly chosen apps=Случайная подборка приложений
 Featured Applications=Избранные приложения
 
 ; Categories try not to be excessively long This is displayed on the left of CA screen
@@ -338,12 +338,12 @@ This application is not compatible with your version of Unraid=Это прило
 Another browser tab or device has updated the displayed templates Some actions are not available=Шаблоны обновлены на другом устройстве или в другой вкладке браузера. Некоторые действия недоступны.
 WebUI=Веб-интерфейс
 Reinstall=Переустановить
-Reinstall From Previous Apps=Переустановить из списка ранее установленных
+Reinstall From Previous Apps=Переустановить из истории
 Install=Установить
 Uninstall=Удалить
 Project=Проект
 Read Me First=Сначала прочтите
-Install another instance=Установить ещё один экземпляр
+Install another instance=Установить ещё одну копию
 Install Using The Templates Default Tag=Установить с тегом по умолчанию из шаблона
 Moderator Comments=Комментарии модератора:
 Note not all authors keep up to date on change logs=Обратите внимание, что не все авторы постоянно обновляют журналы изменений.
@@ -363,9 +363,9 @@ Support Forum=Форум поддержки
 
 ; as in more than 100000
 More than %s=Более %s
-Remove from Previous Apps=Удалить из списка ранее установленных
+Remove from Previous Apps=Удалить из истории установок
 Remove=Удалить
-See All Apps=Смотреть все приложения
+See All Apps=Показать все
 Favourite=В избранном
 Application Type=Тип приложения
 
@@ -438,16 +438,16 @@ Updating Content=Обновление контента
 Language=Язык
 Switch to this language=Переключиться на этот язык
 Country Code=Код страны
-Install Language Pack=Установить языковой пакет
-Remove Language Pack=Удалить языковой пакет
-Update Language Pack=Обновить языковой пакет
+Install Language Pack=Установить язык
+Remove Language Pack=Удалить язык
+Update Language Pack=Обновить язык
 Installed Version=Установленная версия
 A note about translations=Примечание о переводах
 Click here to view the language changelog=Нажмите, чтобы посмотреть список изменений перевода
-View Missing Translations=Показать отсутствующие переводы
+View Missing Translations=Показать без перевода
 
 ; Update Checks
-Check For Updates=Проверить наличие обновлений
+Check For Updates=Проверить обновления
 Check for updates already running=Проверка обновлений уже выполняется
 Checking for docker container updates=Проверка обновлений контейнеров Docker
 Checking for plugin updates=Проверка обновлений плагинов
@@ -461,3 +461,5 @@ An error occurred - Could not determine configuration=Произошла оши�
 
 ; WebGui
 Click Install to download and install the Community Applications plugin=Нажмите **Установить**, чтобы скачать и установить плагин **Community Applications**
+Most Popular Plugins=Популярные плагины
+The most popular plugins installed by other Unraid users=Плагины, которые чаще всего устанавливают пользователи Unraid
