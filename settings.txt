@@ -1,5 +1,6 @@
 %s ago=%s назад
 %s is out of range minimum 1 maximum 65535=%s is out of range (minimum 1 maximum 65535)
+
 ; Keep the original plugin name in settings
 12 hours=
 24 hours=
@@ -187,10 +188,10 @@ Default ISO storage path=
 Default network bridge=Сетевой мост по умолчанию
 Default network source=
 Default partition format=
-Default SMART attribute notifications=
-Default SMART controller type=
-Default SMART notification tolerance level=
-Default SMART notification value=
+Default SMART attribute notifications=Default S.M.A.R.T. attribute notifications
+Default SMART controller type=Default S.M.A.R.T. controller type
+Default SMART notification tolerance level=Default S.M.A.R.T. notification tolerance level
+Default SMART notification value=Default S.M.A.R.T. notification value
 Default spin down delay=
 Default VM storage path=
 Default warning disk temperature threshold=
@@ -246,7 +247,7 @@ Docker VMs=Docker + ВМ
 Docker volume info=
 Docker will be available after Array is Started=
 Docker=
-Dont show RDP option=
+Dont show RDP option=Don’t show RDP option
 download error=
 Download Windows VirtIO driver ISO=
 Downloading=Загрузка
@@ -328,7 +329,7 @@ Gateway=
 Generate Key=
 Generate Keypair=
 Global Share Settings=
-Global SMART Settings=
+Global SMART Settings=Global S.M.A.R.T. Settings
 GraphQL API Developer Sandbox=
 GRUB Configuration=
 Hardware=
@@ -932,7 +933,7 @@ Workgroup=
 Write corrections to parity disk=
 Wrong PTP server address=
 WSD options experimental=WSD options [experimental]
-xfs vDisk=
+xfs vDisk=XFS vDisk
 Yearly=
 You can not exclude this interface=
 You must be signed in to Unraidnet in order to generate an Unraidnet SSL certificate=You must be signed in to Unraid.net in order to generate an Unraid.net SSL certificate
@@ -946,7 +947,7 @@ Your server has been registered=
 Your Unraid Server is reachable from the internet=
 YYYY-MM-DD=
 zfs pool information=
-zfs=
+zfs=ZFS
 
 ; My Servers plugin
 Account status=
@@ -992,5 +993,3 @@ to the Unraid server at=
 Transient errors in this log can be ignored unless you are having issues=
 Unraid API extra origins=
 View Flash Backup Error Log=
-
-; Note: May 31, 2025 - 927 missing translations

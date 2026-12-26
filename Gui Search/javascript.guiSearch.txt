@@ -1,4 +1,1 @@
-
-
-; Note: April 21, 2025 - 1 missing translations
 Search WebGUI=

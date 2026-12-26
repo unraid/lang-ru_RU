@@ -10,7 +10,7 @@ Current User Watches=
 Disable NIC Flow Control=
 Disable NIC Offload=
 Disk Cache=
-Dont change the Disk Cache settings until you read and understand this=
+Dont change the Disk Cache settings until you read and understand this=Don’t change the Disk Cache settings until you read and understand this
 Driver=
 Enable Intel TurboAMD Performance Boost=Enable Intel Turbo/AMD Performance Boost
 Enable syslog Archiving=
@@ -20,14 +20,14 @@ Ethernet NICS=
 Flow Control=
 for additional ideas on improving your Unraid performance and solving problems=
 for information on the issue=
-Go to Settings->Syslog Server and enable the Syslog Server=
+Go to Settings->Syslog Server and enable the Syslog Server=Go to 'Settings → Syslog Server' and enable the Syslog Server.
 Governor=
 Guide=
 If you are experiencing OOM errors, try adjusting the Disk Cache settings on the Tweaks page=
 If you configure VLANs on Unraid, you should make Unraid the Master Browser=
-If you dont Unraid may not detect the Master Browser for all network interfaces correctly=
+If you dont Unraid may not detect the Master Browser for all network interfaces correctly=If you don’t, Unraid may not detect the Master Browser for all network interfaces correctly
 If you have an Intel Processor, it may appear that all CPUs are constantly running at full speed=
-If you set the 'Power Save' CPU Governor, you may see your processors stuck at 800 MHz=
+If you set the Power Save CPU Governor, you may see your processors stuck at 800 MHz=If you set the 'Power Save' CPU Governor, you may see your processors stuck at 800 MHz.
 Install the Fix Common Problems plugin and resolve any Unraid configuration problems=
 Intel TurboAMD Performance Boost=Intel Turbo/AMD Performance Boost
 It is recommended that you update Unraid to the latest stable version to get the latest features, bug fixes, and security updates=
@@ -36,7 +36,7 @@ It is recommended you use the 'Performance' Governor for best performance and po
 Make changes slowly=
 Make one change at a time and verify if it improves your situation=
 Making changes here can briefly interrupt your network operation=
-Many plugins are no longer compatible with older Unraid versons=
+Many plugins are no longer compatible with older Unraid versions=
 Max SMB Open Files=
 Max User Instances=
 Max User Watches=
@@ -53,7 +53,7 @@ Processes to kill before Array is Stopped=
 Put the IP address of your server in the Remote syslog server field=
 Read this=
 Schedule CPU Power Saving Mode=
-Some have reported better VM performance with media streaming and gaming VMs with the suggestions on this=
+Some have reported better VM performance with media streaming and gaming VMs with the suggestions on this=Some users have reported better VM performance, especially for media streaming and gaming VMs, when applying the suggestions here.
 Some have reported faster and more consistent network performance by making changes in networking parameters on the Tweaks tab of this plugin=
 Some of the settings will consume RAM and may end up causing Linux to terminate some processes to free up RAM=
 Some people are reporting OOM out of memory errors=
@@ -78,9 +78,8 @@ Version 6.11.4 and later=
 You can check CPU frequencies on the command line with=
 You may actually cause more problems than you solve if there are problems with your Unraid configuration=
 
-;
 ; Help
-;
+
 :tips_tweaks_general_plug:
 > Some General Recommendations:
 >
@@ -192,7 +191,6 @@ You may actually cause more problems than you solve if there are problems with y
 > The 'governor' choices are: 'ondemand', 'performance', 'powersave', 'conservative', and 'schedutil'.
 :end
 
-
 :tips_tweaks_power_save_cpu_governor_plug:
 > Select the Power Saving CPU Scaling Governor you want to use.
 >
@@ -202,14 +200,9 @@ You may actually cause more problems than you solve if there are problems with y
 > + "Schedutil" - Set all CPUs frequency scaling to schedutil.  This sets CPU frequency based on the Linux scheduler.  Note: This is still in development.
 :end
 
-:tips_tweak_turbo_plug:
-> Set to 'Yes' to enable the Intel Turbo or AMD Performance Boost Mode.  Set 'No' to disable.  Set to 'Schedule' to enable Turbo/AMD Performance Boost mode on/off based on the times set below.
-:end
-
 :tips_tweaks_scheduled_plug:
 > Set to 'Yes' to enable scheduled CPU Power Saving mode based on the times set below for Normal and Power Saving modes.
 :end
-
 
 :tips_tweaks_cpu_state_plug:
 > Enter the time you want to set the governor to selected Power Saving mode in 24 hour format hh:mm.
@@ -218,7 +211,6 @@ You may actually cause more problems than you solve if there are problems with y
 :tips_tweaks_performance_plug:
 > Enter the time you want to set the governor to Normal CPU Scaling Governor in 24 hour format hh:mm.
 :end
-
 
 :tips_tweaks_syslog_archive_plug:
 > Set to 'Yes' to enable the capture and archive of syslogs and run a diagnostics on shutdown.  Logs and diagnostics are saved to /boot/logs/.
@@ -234,6 +226,3 @@ You may actually cause more problems than you solve if there are problems with y
 >
 > Note: Be careful with the processes you kill here.  You could lose data!
 :end
-
-
-; Note: April 21, 2025 - 79 missing translations

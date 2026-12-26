@@ -286,7 +286,6 @@ VM Console WS Port=WS порт консоли ВМ
 VM creation error=Ошибка создания ВМ
 VM image deletion error=Ошибка удаления образа ВМ
 VM Name=Имя ВМ
-VM Usage Statisics=
 VM Usage Statistics=
 VNC Keyboard=Клавиатура VNC
 VNC Password=Пароль VNC
@@ -301,5 +300,3 @@ Windows 7XP=Windows 7/XP
 Windows 82012, newer Linux distros=Windows 8/2012, newer Linux distros
 wsport for virtual console=
 XML View=Просмотр XML
-
-; Note: May 31, 2025 - 231 missing translations
