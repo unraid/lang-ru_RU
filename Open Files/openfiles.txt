@@ -1,18 +1,18 @@
-Enable Kill Button=
-Process=
-Kill Process=
-Kill this Process holding files open=
-Process ID=
-Open=
-May prevent shutdown=
-File Name and Path=
-An entry for bash means you have a terminal session open with the working directory on the array=
-If smbd is listed, it means that another computer has a samba share mounted=
-Files open by Samba usually wont prevent array shutdown=
-No open files=
-Kill=
-Command timed out=
-Cannot get list of open files=
+Enable Kill Button=Включить кнопку принудительного завершения
+Process=процесс
+Kill Process=Завершить процесс принудительно
+Kill this Process holding files open=Принудительно завершить процесс, удерживающий файлы открытыми
+Process ID=Идентификатор процесса
+Open=Открыто
+May prevent shutdown=Может предотвратить остановку
+File Name and Path=Имя файла и путь
+An entry for bash means you have a terminal session open with the working directory on the array=Запись bash означает, что открыт сеанс терминала с рабочим каталогом на диске массива.
+If smbd is listed, it means that another computer has a samba share mounted=Запись smbd означает, что на другом компьютере смонтирован общий ресурс Samba.
+Files open by Samba usually wont prevent array shutdown=Файлы, открытые через Samba, обычно не мешают остановке массива.
+No open files=Нет открытых файлов
+Kill=Завершить принудительно
+Command timed out=Истекло время ожидания выполнения команды
+Cannot get list of open files=Невозможно получить список открытых файлов
 
 ; Help
 

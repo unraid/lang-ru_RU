@@ -1,1 +1,1 @@
-Search WebGUI=
+Search WebGUI=Поиск по веб-интерфейсу

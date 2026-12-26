@@ -1,10 +1,10 @@
-Current date and time=
-Hide map=
-New date and time=
-NTP server=
-Show map=
-Time zone=
-Use NTP=
+Current date and time=Текущая дата и время
+Hide map=Скрыть карту
+New date and time=Новая дата и время
+NTP server=NTP-сервер
+Show map=Показать карту
+Time zone=Часовой пояс
+Use NTP=Использовать NTP
 
 :timezone_plug:
 > Select your applicable time zone from the drop-down list.

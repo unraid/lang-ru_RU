@@ -1,13 +1,13 @@
-Display Events=
-File Activity=
-File Activity Monitoring=
-Start File Activity=
-Stop File Activity Monitoring=
-Clear the File Activity log=
-Refresh Page=
-Enable File Activity Monitoring=
-Enable for Unassigned Devices=
-Enable for Cache and Pool Disks=
+Display Events=Отображение событий
+File Activity=Активность файлов
+File Activity Monitoring=Мониторинг активности файлов
+Start File Activity=Запустить мониторинг активности файлов
+Stop File Activity Monitoring=Остановить мониторинг активности файлов
+Clear the File Activity log=Очистить журнал активности файлов
+Refresh Page=Обновить страницу
+Enable File Activity Monitoring=Включить мониторинг активности файлов
+Enable for Unassigned Devices=Включить для неназначенных устройств
+Enable for Cache and Pool Disks=Включить для дисков кеша и пулов
 
 ; Help
 

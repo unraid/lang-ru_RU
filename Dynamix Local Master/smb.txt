@@ -1,9 +1,9 @@
-Current elected master=
-is current local master browser=
-Local master=
-Monitor local master election=
-please wait, obtaining=
-Workgroup=
+Current elected master=Выбранный мастер-браузер
+is current local master browser=Текущий локальный мастер-браузер
+Local master=Локальный мастер-браузер
+Monitor local master election=Отслеживать выборы локального мастер-браузера
+please wait, obtaining=Подождите, идёт получение данных
+Workgroup=Рабочая группа
 
 :smb_workgroup_plug:
 > Enter your local network Workgroup name. Usually this is "WORKGROUP".

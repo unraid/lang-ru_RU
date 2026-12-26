@@ -1,24 +1,24 @@
-Automatic theming=
-Bing API key=
-Bing=
-City name=
-Country name=
-Day theme=
-Geocoding service=
-Google API key=
-Google=
-MapQuest API key=
-MapQuest=
-Night theme=
-No geographical coordinates found for the given address=
-Please adjust=
-Postal code=
-See=
-Street address=
-this site=
-to obtain a Bing API key=
-to obtain a Google API key=
-to obtain a MapQuest API key=
+Automatic theming=Автоматическая смена темы
+Bing API key=Ключ API Bing
+Bing=Bing
+City name=Название города
+Country name=Название страны
+Day theme=Дневная тема
+Geocoding service=Служба геокодирования
+Google API key=Ключ Google API
+Google=Google
+MapQuest API key=Ключ API MapQuest
+MapQuest=MapQuest
+Night theme=Ночная тема
+No geographical coordinates found for the given address=Географические координаты для данного адреса не найдены.
+Please adjust=Исправьте
+Postal code=Почтовый индекс
+See=Посмотрите
+Street address=Улица и номер дома
+this site=Этот сайт
+to obtain a Bing API key=Получить ключ Bing API
+to obtain a Google API key=Чтобы получить ключ Google API
+to obtain a MapQuest API key=Получить ключ API MapQuest
 
 :day_night_plug:
 > Enter your address information (street, city, country) which is used to calculate the sunrise and sunset times of your location.
