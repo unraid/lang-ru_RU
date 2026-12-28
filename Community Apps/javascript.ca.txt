@@ -1,17 +1,14 @@
-
-
-; Note: April 21, 2025 - 14 missing translations
-Search for %s=
-DockerHub Search for %s=
-Are you sure you want to delete %s from the list of previously installed applications=
-Are you sure you want to uninstall %s=
-Are you sure you want to remove the private application %s by %s=
-Removing %s=
-Uninstalling %s=
-Install %s Selected Application=
-Install %s Selected Applications=
-Are you sure you want to install %s docker and %s plugin applications=
-Install Application=
-Install Applications=
-Something really wrong went on during %s=
-Are you sure you want to delete %s applications from the previously installed list=
+Search for %s=Поиск: %s
+DockerHub Search for %s=Поиск в Docker Hub: %s
+Are you sure you want to delete %s from the list of previously installed applications=Удалить %s из списка ранее установленных приложений?
+Are you sure you want to uninstall %s=Удалить %s?
+Are you sure you want to remove the private application %s by %s=Удалить частное приложение %s (автор: %s)?
+Removing %s=Удаление %s
+Uninstalling %s=Удаление %s
+Install %s Selected Application=Установить выбранное приложение (%s)
+Install %s Selected Applications=Установить выбранные приложения (%s)
+Are you sure you want to install %s docker and %s plugin applications=Установить приложения Docker (%s) и плагины (%s)?
+Install Application=Установить приложение
+Install Applications=Установить приложения
+Something really wrong went on during %s=При выполнении операции «%s» произошла серьёзная ошибка.
+Are you sure you want to delete %s applications from the previously installed list=Удалить приложения (%s) из списка ранее установленных?

@@ -1,14 +1,11 @@
-
-
-; Note: April 21, 2025 - 11 missing translations
-Disabling Spectre, Meltdown and Zombieload MDS mitigations may improve your CPU speed But these are security risks for certain workloads, and disabling the mitigations is purely all at your own risk=
-Mitigations currently disabled=
-Mitigations currently enabled=
-Status=
-will be updated after rebooting the server=
-Enable Mitigations=
-Disable Mitigations=
-Disable Security Mitigations A Reboot Is Required For Changes To Take Effect=
-A Reboot Is Required For Changes To Take Effect=
-Mitigations will be enabled after a reboot=
-Mitigations will be disabled after a reboot=
+Disabling Spectre, Meltdown and Zombieload MDS mitigations may improve your CPU speed But these are security risks for certain workloads, and disabling the mitigations is purely all at your own risk=Отключение защиты от Spectre, Meltdown и ZombieLoad MDS может повысить производительность ЦП, но при некоторых нагрузках это создаёт угрозу безопасности. Вы отключаете защиту на свой страх и риск.
+Mitigations currently disabled=Отключённые меры защиты
+Mitigations currently enabled=Включённые меры защиты
+Status=Статус
+will be updated after rebooting the server=обновится после перезагрузки сервера
+Enable Mitigations=Включить защиту
+Disable Mitigations=Отключить защиту
+Disable Security Mitigations A Reboot Is Required For Changes To Take Effect=Отключение мер защиты. Для применения изменений требуется перезагрузка.
+A Reboot Is Required For Changes To Take Effect=Чтобы изменения вступили в силу, перезагрузите сервер
+Mitigations will be enabled after a reboot=Защита включится после перезагрузки
+Mitigations will be disabled after a reboot=Защита отключится после перезагрузки

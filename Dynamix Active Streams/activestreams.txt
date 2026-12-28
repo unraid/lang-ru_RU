@@ -1,3 +1,12 @@
+Halt=Остановить
+Host Address=Адрес хоста
+Host=Хост
+No active streams=Нет активных потоков
+Playtime=время воспроизведения
+Stop stream=Остановить поток
+Stream=Поток
+User Name=Имя пользователя
+User=Пользователь
 
 :streams_plug:
 > Give symbolic names to IP addresses, which are displayed on the active streams page.
@@ -6,14 +15,3 @@
 >
 > To remove a name association, clear the respective user name box and press apply.
 :end
-
-; Note: April 21, 2025 - 9 missing translations
-Halt=
-Host Address=
-Host=
-No active streams=
-Playtime=
-Stop stream=
-Stream=
-User Name=
-User=

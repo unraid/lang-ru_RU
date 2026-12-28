@@ -1,5 +1,23 @@
-Day Date=Day / Date
-HHMM=HH:MM
+Any=Любой
+Daily schedule=Ежедневный график
+Day Date=День / Дата
+Hour=Час
+Hourly schedule=Почасовой график
+Minute=Минута
+Monthly schedule=Ежемесячное расписание
+Scheduled Tasks=Запланированные задачи
+Weekly schedule=Недельное расписание
+Day of the month=День месяца
+Day of the week=День недели
+Every 2 hours=Каждые 2 часа
+Every 3 hours=Каждые 3 часа
+Every 4 hours=Каждые 4 часа
+Every 6 hours=Каждые 6 часов
+Every 8 hours=Каждые 8 часов
+Every hour=Каждый час
+HHMM=ЧЧ:ММ
+SSD TRIM schedule=Расписание SSD TRIM
+Time of the day=Время суток
 
 :trim_schedule_plug:
 > Choose a trim schedule ranging from hourly, daily, weekly and monthly.
@@ -20,23 +38,3 @@ HHMM=HH:MM
 >
 > For the other schedules choose here the time of the day trim should start.
 :end
-
-; Note: April 21, 2025 - 18 missing translations
-Any=
-Daily schedule=
-Hour=
-Hourly schedule=
-Minute=
-Monthly schedule=
-Scheduled Tasks=
-Weekly schedule=
-Day of the month=
-Day of the week=
-Every 2 hours=
-Every 3 hours=
-Every 4 hours=
-Every 6 hours=
-Every 8 hours=
-Every hour=
-SSD TRIM schedule=
-Time of the day=

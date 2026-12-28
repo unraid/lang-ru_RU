@@ -1,13 +1,10 @@
-
-
-; Note: April 21, 2025 - 10 missing translations
-Click DETECT=
-Detect=
-Exclude drives=
-Fan control function=
-High temperature threshold=
-Low temperature threshold=
-Minimum PWM value=
-PWM controller=
-PWM fan=
-Refresh interval=
+Click DETECT=Нажмите «Обнаружить»
+Detect=Обнаружить
+Exclude drives=Исключить диски
+Fan control function=Управление вентиляторами
+High temperature threshold=Верхний порог температуры
+Low temperature threshold=Нижний порог температуры
+Minimum PWM value=Минимальное значение ШИМ
+PWM controller=ШИМ-контроллер
+PWM fan=Вентилятор с ШИМ
+Refresh interval=Интервал обновления

@@ -1,3 +1,28 @@
+Adaptive=Адаптивный
+Cache pressure of directories on system=Интенсивность вытеснения каталогов из системного кеша
+Check HELP for filter example=Пример фильтра см. в справке
+Disk Idle Timer=Таймер простоя диска
+Folder caching function=Кеширование папок
+for adaptive depth=для адаптивной глубины
+Important - check HELP if disks spin up=Важно! Если диски запускаются, обратитесь к справке
+Included folders=Включённые папки
+Memory available to the 'cache_dirs' script increase if it dies=Память для скрипта cache_dirs (увеличьте при сбоях)
+Logging=Журналирование
+Maximum interval between folder scans=Максимальный интервал между сканированиями папок
+Maximum level depth=Максимальная глубина
+Minimum interval between folder scans=Минимальный интервал между сканированиями папок
+Minimum level depth=Минимальная глубина
+or see=или посмотреть
+Run scan of each disk in a separate thread=Сканировать каждый диск в отдельном потоке
+Timeout during disk-idle period=Время ожидания при простое диска
+Timeout during initial startup or less-idle period=Время ожидания при запуске или до истечения таймера простоя
+Timeout when all directories have been cached=Время ожидания после кеширования всех каталогов
+Scan user shares mntuser=Сканировать пользовательские ресурсы (/mnt/user)
+Suspend during Mover process=Приостанавливать на время переноса файлов
+unlimited=без ограничений
+Unraid forum=Форум Unraid
+Use Adaptive depth=Использовать адаптивную глубину
+User defined options=Пользовательские параметры
 
 :cachedirs_info_plug:
 > Folder Caching Info
@@ -114,30 +139,3 @@
 >
 > Note that the single quotes around argument to -a is important. Double-quotes do not work in the current version, so unfortunately its not currently possible to filter with '-name "*Old" -prune'.
 :end
-
-; Note: April 21, 2025 - 25 missing translations
-Adaptive=
-Cache pressure of directories on system=
-Check HELP for filter example=
-Disk Idle Timer=
-Folder caching function=
-for adaptive depth=
-Important - check HELP if disks spin up=
-Included folders=
-Memory available to the cache_dirs script increase if it dies=Memory available to the cache_dirs script (increase if it dies)
-Logging=
-Maximum interval between folder scans=
-Maximum level depth=
-Minimum interval between folder scans=
-Minimum level depth=
-or see=
-Run scan of each disk in a separate thread=
-Timeout during disk-idle period=
-Timeout during initial startup or less-idle period=
-Timeout when all directories have been cached=
-Scan user shares mntuser=Scan user shares (/mnt/user)
-Suspend during Mover process=Suspend during 'Mover' process
-unlimited=
-Unraid forum=
-Use Adaptive depth=
-User defined options=

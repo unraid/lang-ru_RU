@@ -1,6 +1,61 @@
+Add=Добавить
+Auto Mount USB Devices=Автоматически монтировать USB-устройства
+Case-sensitive names=Имена с учётом регистра
+Change Disk UUID=Изменить UUID диска
+Change UUID=Изменить UUID
+Command times=Время выполнения команд
+Common Script=Общий скрипт
+Common Settings=Общие настройки
+Destructive Mode=Режим разрушающих операций
+Disabled=Отключено
+Disk spin down is managed by Unraid=Остановкой дисков управляет Unraid
+Enable NFS export=Включить экспорт NFS
+Enable SMB Security=Включить защиту SMB
+Enable Time Machine=Включить Time Machine
+Enter Disk Password=Введите пароль диска
+Enter the Remote Server name or IP address and the results from the Remote Server Test will show in the Result text area=Введите имя или IP-адрес удалённого сервера. Результаты проверки появятся в поле **Результат**.
+Enter Pool Mount Point=Введите точку монтирования пула
+Legacy Mount Point Compatibility=Совместимость со старыми точками монтирования
+Mount SSDs with discard option=Монтировать SSD с параметром discard
+NFS Security=Безопасность NFS
+NFS Settings=Настройки NFS
+NFS must be enabled in Settings->NFS to enable NFS Export=Для экспорта NFS включите NFS в разделе «Настройки > NFS».
+NFS Version to use when Mounting Remote Shares=Версия NFS для монтирования удалённых ресурсов
+Public=Открытый
+Private=Закрытый
+Private Hidden=Закрытый скрытый ресурс
+Refresh and Update=Обновить данные и представление
+Remote Share Mount Wait Time=Время ожидания монтирования удалённого ресурса
+Rule=Правило
+Select Disk=Выберите диск
+See Help=См. справку
+Set Encrypted Disk Password=Задать пароль зашифрованного диска
+Set Password=Установить пароль
+Set Pool Mount Point=Задать точку монтирования пула
+Set the Pool Mount Point for this disk=Задать точку монтирования пула для этого диска
+Set the disk Password=Задать пароль диска
+SMB Settings=Настройки SMB
+SMB Sharing=Общий доступ по SMB
+Specify SMB Version when Mounting Remote Shares=Версия SMB для монтирования удалённых ресурсов
+Spin down disks=Остановить диски
+Test=Тест
+Testing=Тестовый режим
+Test the Remote Server=Проверить удалённый сервер
+The Unassigned Devices Plus plugin must be installed to enable Destructive Mode=Для включения режима разрушающих операций установите плагин Unassigned Devices Plus
+This is a tool to help troubleshoot Remote Servers ability to serve SMB and NFS shares=Этот инструмент помогает выявить неполадки на удалённых серверах с общими ресурсами SMB и NFS.
+Time Machine volume size limit=Ограничение размера тома Time Machine
+to SMB share config=в конфигурацию ресурса SMB
+Udev and Hotplug=udev и горячее подключение
+Unassigned Devices=Неназначенные устройства
+Unraid 6.10 or later is required for NFSv4 support=Для поддержки NFSv4 требуется Unraid 6.10 или более поздней версии
+Upgrade ZFS Pool=Обновить пул ZFS
+Use only when directed for support because the messages can flood the log=Используйте только по указанию службы поддержки. Большое число сообщений может переполнить журнал.
+Warning=Предупреждение
+Windows may require a valid User to be defined even for Public shares=Windows может потребовать учётную запись пользователя даже для открытых общих ресурсов
+Working=Выполняется
 
 ; Help
-;
+
 :ud_settings_plus_plug:
 > **Note:** The 'Unassigned Devices Plus' plugin must be installed in order to mount HFS+ and exFAT disk formats, and enable destructive mode.
 :end
@@ -156,61 +211,3 @@
 
 > By ensuring that NFS is enabled, configured with the correct permissions, and exported directories are allowed for your client IP, showmount should list the available exports.
 :end
-
-; Note: April 21, 2025 - 56 missing translations
-Add=
-Auto Mount USB Devices=
-Case-sensitive names=
-Change Disk UUID=
-Change UUID=
-Change Disk UUID=
-Command times=
-Common Script=
-Common Settings=
-Destructive Mode=
-Disabled=
-Disk spin down is managed by Unraid=
-Enable NFS export=
-Enable SMB Security=
-Enable Time Machine=
-Enter Disk Password=
-Enter the Remote Server name or IP address and the results from the Remote Server Test will show in the Result text area=Enter the Remote Server name or IP address and the results from the Remote Server Test will show in the **Result** text area
-Enter Pool Mount Point=
-Legacy Mount Point Compatibility=
-Mount SSDs with discard option=
-NFS Security=
-NFS Settings=
-NFS must be enabled in Settings->NFS to enable NFS Export=
-NFS Version to use when Mounting Remote Shares=
-Public=
-Private=
-Private Hidden=
-Refresh and Update=
-Remote Share Mount Wait Time=
-Rule=
-Select Disk=
-See Help=
-Set Encrypted Disk Password=
-Set Password=
-Set Pool Mount Point=
-Set the Pool Mount Point for this disk=
-Set the disk Password=
-SMB Settings=
-SMB Sharing=
-Specify SMB Version when Mounting Remote Shares=
-Spin down disks=
-Test=
-Testing=
-Test the Remote Server=
-The Unassigned Devices Plus plugin must be installed to enable Destructive Mode=
-This is a tool to help troubleshoot Remote Servers ability to serve SMB and NFS shares=
-Time Machine volume size limit=
-to SMB share config=
-Udev and Hotplug=
-Unassigned Devices=
-Unraid 6.10 or later is required for NFSv4 support=
-Upgrade ZFS Pool=
-Use only when directed for support because the messages can flood the log=
-Warning=
-Windows may require a valid User to be defined even for Public shares=
-Working=

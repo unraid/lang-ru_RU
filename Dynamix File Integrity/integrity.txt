@@ -1,8 +1,5 @@
-
-
-; Note: April 21, 2025 - 5 missing translations
-Aborted - export file not found=
-Import=
-Build up-to-date=
-Export up-to-date=
-Operation aborted=
+Aborted - export file not found=Отменено: файл экспорта не найден
+Import=Импортировать
+Build up-to-date=Хеши актуальны
+Export up-to-date=Экспортированные данные актуальны
+Operation aborted=Операция прервана

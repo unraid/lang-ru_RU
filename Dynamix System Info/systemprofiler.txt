@@ -1,8 +1,5 @@
-
-
-; Note: April 21, 2025 - 5 missing translations
-Not available=
-P + Q algorithm=
-System Overview=
-Unraid server=
-Unraid system=
+Not available=Недоступно
+P + Q algorithm=Алгоритм P + Q
+System Overview=Обзор системы
+Unraid server=Сервер Unraid
+Unraid system=Система Unraid

@@ -1,25 +1,22 @@
-
-
-; Note: April 21, 2025 - 22 missing translations
-Do you want to pause all running preclear sessions=
-Do you want to proceed=
-Do you want to resume all running preclear sessions=
-Do you want to resume it instead of starting a new one=
-Do you want to stop all running preclear sessions=
-Fail=
-Fix=
-Fix Preclear=
-Pause All Preclear Sessions=
-Preclear Log=
-Resume=
-Resume All Preclear Sessions=
-Resume Preclear=
-Set=
-Set Queue Limit=
-Start New=
-Start Preclear=
-Stop All Preclear Sessions=
-Stop Preclear=
-Success=
-There is a previous preclear session available for this drive=
-This will stop all running sessions, halt all processes and remove all related files=
+Do you want to pause all running preclear sessions=Приостановить все сеансы предварительной очистки?
+Do you want to proceed=Вы хотите продолжить?
+Do you want to resume all running preclear sessions=Возобновить все сеансы предварительной очистки?
+Do you want to resume it instead of starting a new one=Возобновить предыдущий сеанс вместо запуска нового?
+Do you want to stop all running preclear sessions=Остановить все сеансы предварительной очистки?
+Fail=Сбой
+Fix=исправить
+Fix Preclear=Исправить предварительную очистку
+Pause All Preclear Sessions=Приостановить все сеансы
+Preclear Log=Журнал предварительной очистки
+Resume=Возобновить
+Resume All Preclear Sessions=Возобновить все сеансы
+Resume Preclear=Возобновить предварительную очистку
+Set=Задать
+Set Queue Limit=Задать лимит очереди
+Start New=Начать новый сеанс
+Start Preclear=Запустить предварительную очистку
+Stop All Preclear Sessions=Остановить все сеансы
+Stop Preclear=Остановить предварительную очистку
+Success=Успех!
+There is a previous preclear session available for this drive=Для этого диска доступен предыдущий сеанс предварительной очистки.
+This will stop all running sessions, halt all processes and remove all related files=Все активные сеансы и процессы будут остановлены, а связанные с ними файлы удалены.

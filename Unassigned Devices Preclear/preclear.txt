@@ -1,3 +1,55 @@
+A disk must be cleared of all partitions before it can be precleared=Перед предварительной очисткой удалите с диска все разделы.
+Cannot Preclear=Предварительная очистка невозможна
+Clear Disk=Очистить диск
+Clear Signature=Удалить сигнатуру
+Clear Stats=Очистить статистику
+Click to show reports=Нажмите, чтобы показать отчёты
+Concurrent Sessions=Одновременные сеансы
+Cycles=Циклы
+Device Model=Модель устройства
+Disk Log Information=Журнал сведений о диске
+Disk Size=Размер диска
+Download Logs=Скачать журналы
+Enable Testing for debugging=Включить тестирование для отладки
+Fast Post-read=Быстрое контрольное чтение
+Firmware=Прошивка
+Fix Preclear=Исправить предварительную очистку
+Identification=Идентификация
+If you set a queue limit, all running preclear sessions above that limit will be paused and remain in the queue until a session finishes=Если число активных сеансов предварительной очистки превышает заданный лимит, лишние сеансы приостанавливаются и ждут в очереди завершения одного из активных сеансов.
+Notifications=Уведомления
+On every cycle and step end=В конце каждого этапа и цикла
+On every 25% of progress=Каждые 25% выполнения
+On every cycle end=В конце каждого цикла
+On preclear end=По завершении предварительной очистки
+Operation=Операция
+Post-read Verify=Проверка контрольным чтением
+Preclear Disks=Предварительная очистка дисков
+Preclear Disk Log=Журнал предварительной очистки диска
+Preclear Log=Журнал предварительной очистки
+Preclear Status=Состояние предварительной очистки
+Preview Progress=Предпросмотр хода выполнения
+Read size=Размер блока чтения
+Remove Report=Удалить отчёт
+Resume all Sessions=Возобновить все сеансы
+Resume Preclear=Возобновить предварительную очистку
+Preview Progress Report=Предпросмотр отчёта о ходе выполнения
+Select Disks=Выберите диски
+Serial Number=Серийный номер
+Set Preclear Queue=Настроить очередь очистки
+Show Preclear Report=Открыть отчёт об очистке
+Skip Pre-read=Пропустить предварительное чтение
+Skip Post-Read=Пропустить контрольное чтение
+Start Multiple Sessions=Запустить несколько сеансов
+Start New=Начать новый сеанс
+Start Preclear=Запустить предварительную очистку
+Stop all Sessions=Остановить все сеансы
+Stop Preclear=Остановить предварительную очистку
+Temp=Температура
+Testing=Тестовый режим
+There are no disks that can be precleared=Нет дисков, которые можно предварительно очистить.
+Verify Signature=Проверить сигнатуру
+Write size=Размер блока записи
+You can use Unassigned Devices to clear the disk=Для очистки диска можно использовать плагин Unassigned Devices.
 
 :preclear_general_help_plug:
 > The Unassigned Devices Preclear can be used to prepare disks for inclusion in the array, clear disks for disposal, and perform stress tests before disks are used in the array.
@@ -5,7 +57,7 @@
 > Only disks that are not being used in the array and have no partitions with file systems will be listed as candidates for preclearing.
 >
 > When a disk is being precleared, you can follow the status on this page, on the Unassigned Devices page, or the preclear status icon in the footer of the Unraid web page.
-> 
+>
 > There are multiple choices for preclearing:
 >
 > The **Enhanced** script authored by user **gfjardim** has the advantage that it supports the enhanced features like pause and resume preclearing.  It also has extensive logging.
@@ -24,57 +76,3 @@
 >
 > The text <em style='color:#00BE37;'>Precleared</em> next to the disk serial number indicates that the disk has a precleared signature.  This will only show when the disk is precleared and the Preclear Stats have been removed.
 :end
-
-; Note: April 21, 2025 - 52 missing translations
-A disk must be cleared of all partitions before it can be precleared=
-Cannot Preclear=
-Clear Disk=
-Clear Signature=
-Clear Stats=
-Click to show reports=
-Concurrent Sessions=
-Cycles=
-Device Model=
-Disk Log Information=
-Disk Size=
-Download Logs=
-Enable Testing for debugging=
-Fast Post-read=
-Firmware=
-Fix Preclear=
-Identification=
-If you set a queue limit, all running preclear sessions above that limit will be paused and remain in the queue until a session finishes=
-Notifications=
-On every cycle and step end=
-On every 25% of progress=
-On every cycle end=
-On preclear end=
-Operation=
-Post-read Verify=
-Preclear Disks=
-Preclear Disk Log=
-Preclear Log=
-Preclear Status=
-Preview Progress=
-Read size=
-Remove Report=
-Resume all Sessions=
-Resume Preclear=
-Preview Progress Report=
-Select Disks=
-Serial Number=
-Set Preclear Queue=
-Show Preclear Report=
-Skip Pre-read=
-Skip Post-Read=
-Start Multiple Sessions=
-Start New=
-Start Preclear=
-Stop all Sessions=
-Stop Preclear=
-Temp=
-Testing=
-There are no disks that can be precleared=
-Verify Signature=
-Write size=
-You can use Unassigned Devices to clear the disk=

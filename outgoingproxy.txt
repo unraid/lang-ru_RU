@@ -1,3 +1,12 @@
+Enable Outgoing Proxy=Включить исходящий прокси
+Name=Имя
+Optional=Необязательно
+Outgoing Proxy=Исходящий прокси
+Password=Пароль
+Please match the requested format=Соблюдайте указанный формат
+Required=Обязательно
+Select Proxy=Выберите прокси-сервер
+User=Пользователь
 
 :outgoing_proxy_enable_plug:
 > Select the Proxy to use.  Only online Proxies will be selectable.
@@ -22,15 +31,3 @@
 :outgoing_proxy_user_plug:
 > Outgoing Proxy User Name for this Proxy
 :end
-
-
-; Note: December 29, 2024 - 9 missing translations
-Enable Outgoing Proxy=
-Name=
-Optional=
-Outgoing Proxy=
-Password=
-Please match the requested format=
-Required=
-Select Proxy=
-User=

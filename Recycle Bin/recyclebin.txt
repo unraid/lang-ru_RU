@@ -1,6 +1,46 @@
-;
+Age Days=Возраст в днях
+Array=Массив
+Array is stopped=Массив **остановлен**
+Browse the Share Recycle Bin=Открыть корзину ресурса
+Deleted Files=Удалённые файлы
+Deleted Files Log=Журнал удалённых файлов
+Empty=Очистить
+Empty the=Очистить
+Empty All Trash=Очистить все корзины
+Empty Trash=Очистить корзину
+Enable Empty All Trash Button=Включить кнопку «Очистить все корзины»
+Enable Empty Share Trash Button=Включить кнопку «Очистить корзину ресурса»
+Enable on Unassigned Devices=Включить для неназначенных устройств
+Enable Recycle Bin=Включить корзину
+Enable Remove Aged Files Button=Включить кнопку «Удалить старые файлы»
+Excluded Directories=Исключённые каталоги
+Excluded Files=Исключённые файлы
+Excluded Shares=Исключённые общие ресурсы
+Log Deleted Files=Записывать удалённые файлы в журнал
+Recycle Bin=Корзина
+Recycle Bin is empty=Корзина пуста
+Recycle Bin Log=Журнал корзины
+Recycle Bin parameters=Настройки корзины
+Recycle Bin permissions=Права доступа к корзине
+Recycle Bin Total Size=Общий размер корзины
+Refresh the Recycle Bin page=Обновить корзину
+Remove Aged Files=Удалить старые файлы
+Remove aged files from the Recycle Bin=Удалить старые файлы из корзины
+Remove Aged Files Notification=Уведомление об удалении старых файлов
+Remove Aged Files on Schedule=Удалять старые файлы по расписанию
+Remove all files from the Recycle Bin=Удалить все файлы из корзины
+Restart the Recycle Bin=Перезагрузить корзину
+Share Type=Типы общих ресурсов
+SMB Share=Общий ресурс SMB
+Start the Recycle Bin=Запустить корзину
+Starting and stopping the Recycle Bin can cause SMB shares to go offline for a short period=При запуске или остановке корзины общие ресурсы SMB могут стать ненадолго недоступны.
+Stop the Recycle Bin=Остановить корзину
+These actions apply to all shares=Эти действия применяются ко всем общим ресурсам
+Trash Size=Размер корзины
+Update Recycle Bin Size in Background=Обновлять размер корзины в фоновом режиме
+
 ; Help
-;
+
 :recycle_bin_shares_plug:
 > Recycle Bin Shares:
 >
@@ -90,45 +130,3 @@
 > The deleted files will show in the log as unlinked files.
 > Click on the 'Clear' button to clear the log.
 :end
-
-; Note: April 21, 2025 - 40 missing translations
-Age Days=
-Array=
-Array is stopped=
-Browse the Share Recycle Bin=
-Deleted Files=
-Deleted Files Log=
-Empty=
-Empty the=
-Empty All Trash=
-Empty Trash=
-Enable Empty All Trash Button=
-Enable Empty Share Trash Button=
-Enable on Unassigned Devices=
-Enable Recycle Bin=
-Enable Remove Aged Files Button=
-Excluded Directories=
-Excluded Files=
-Excluded Shares=
-Log Deleted Files=
-Recycle Bin=
-Recycle Bin is empty=
-Recycle Bin Log=
-Recycle Bin parameters=
-Recycle Bin permissions=
-Recycle Bin Total Size=
-Refresh the Recycle Bin page=
-Remove Aged Files=
-Remove aged files from the Recycle Bin=
-Remove Aged Files Notification=
-Remove Aged Files on Schedule=
-Remove all files from the Recycle Bin=
-Restart the Recycle Bin=
-Share Type=
-SMB Share=
-Start the Recycle Bin=
-Starting and stopping the Recycle Bin can cause SMB shares to go offline for a short period=
-Stop the Recycle Bin=
-These actions apply to all shares=
-Trash Size=
-Update Recycle Bin Size in Background=
