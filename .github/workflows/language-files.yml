@@ -1,0 +1,28 @@
+name: Language files
+
+# pull_request_target runs this file from the default branch, so a pull request cannot switch the
+# check off. That is safe because the check only reads the pull request and never runs any of it.
+# The check itself is in unraid/lang-en_US, for all languages.
+on:
+  pull_request_target:
+
+permissions: {}
+
+jobs:
+  code:
+    name: No code in language files
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: unraid/lang-en_US/.github/actions/check-language-files@master
+        with:
+          test: code
+
+  phrases:
+    name: Left side of new lines
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: unraid/lang-en_US/.github/actions/check-language-files@master
+        with:
+          test: phrases
